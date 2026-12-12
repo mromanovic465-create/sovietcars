@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "sovietcars",
+  "version": "${version}",
+  "name": "Soviet Cars",
+  "description": "Деталізовані радянські машини з кабіною, ключем запалювання і звуком двигуна.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.sovietcars.SovietCarsMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

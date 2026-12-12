@@ -1,0 +1,18 @@
+{
+  "engine": {
+    "sounds": [
+      {
+        "name": "sovietcars:engine",
+        "stream": false
+      }
+    ]
+  },
+  "engine_start": {
+    "sounds": [
+      {
+        "name": "sovietcars:engine_start",
+        "stream": false
+      }
+    ]
+  }
+}
